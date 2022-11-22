@@ -15,3 +15,6 @@
 
 **Diagrama de Atividades**
 * [Diagrama de Atividades](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Atividades)
+
+**Diagrama de Componentes**
+* [Diagrama de Componentes](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Componentes)
