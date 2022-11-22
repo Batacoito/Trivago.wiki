@@ -18,3 +18,6 @@
 
 **Diagrama de Componentes**
 * [Diagrama de Componentes](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Componentes)
+
+**Diagrama de Implantação**
+* [Diagrama de Implantação](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o)
