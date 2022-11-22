@@ -10,4 +10,4 @@
 * [Menu Diagrama de Sequências](https://github.com/Batacoito/Trivago/wiki/Menu-Diagrama-de-Sequ%C3%AAncias)
 
 **Diagrama de estados**
-* [Menu]
+* [Menu Diagrama de Estados](https://github.com/Batacoito/Trivago/wiki/Menu-Diagrama-de-Estados)
