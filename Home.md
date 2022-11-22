@@ -1,6 +1,6 @@
 Sistema de gerenciamento de elevadores de uma rede de hotéis
 
-**Integrantes:
+* Integrantes:
 
 Kawê Vinicius Barboza de Carvalho R.A: 22.120.018 - 1
 
