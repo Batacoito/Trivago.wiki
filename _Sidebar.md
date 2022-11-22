@@ -2,6 +2,7 @@
 
 **Casos de Uso**
 * [Casos de Uso](https://github.com/Batacoito/Trivago/wiki/Casos-de-Uso)
+* [Descrição dos Casos de Uso](https://github.com/Batacoito/Trivago/wiki/Descri%C3%A7%C3%A3o-dos-Casos-de-Uso)
 
 **Diagrama de Classes**
 * [Diagrama de Classes](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Classes)
