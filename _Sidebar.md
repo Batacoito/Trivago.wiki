@@ -11,3 +11,6 @@
 
 **Diagrama de Estados**
 * [Menu Diagrama de Estados](https://github.com/Batacoito/Trivago/wiki/Menu-Diagrama-de-Estados)
+
+**diagrama de Estados**
+* [Diagrama de Estados](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Atividades)
