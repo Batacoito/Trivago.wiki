@@ -5,3 +5,6 @@
 
 **Diagrama de Classes**
 * [Diagrama de Classes](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Classes)
+
+**Diagrama de Sequências**
+* [Menu Diagrama de Sequências](https://github.com/Batacoito/Trivago/wiki/Menu-Diagrama-de-Sequ%C3%AAncias)
