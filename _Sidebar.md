@@ -9,6 +9,11 @@
 
 **Diagrama de Sequências**
 * [Menu Diagrama de Sequências](https://github.com/Batacoito/Trivago/wiki/Menu-Diagrama-de-Sequ%C3%AAncias)
+* [Diagrama de Sequências gerenciar usuário](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Sequ%C3%AAncias-gerenciar-usu%C3%A1rio)
+* [Diagrama de Sequências avisar emergência](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Sequ%C3%AAncias-avisar-emerg%C3%AAncia)
+* [Diagrama de Sequências avisar incêndio](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Sequ%C3%AAncias-avisar-inc%C3%AAndio)
+* [Diagrama de Sequências chamar ajuda](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Sequ%C3%AAncias-chamar-ajuda)
+* [Diagrama de Sequências chamar elevador](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Sequ%C3%AAncias-chamar-elevador)
 
 **Diagrama de Estados**
 * [Menu Diagrama de Estados](https://github.com/Batacoito/Trivago/wiki/Menu-Diagrama-de-Estados)
