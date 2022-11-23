@@ -1,1 +1,1 @@
-a
+![](https://media.discordapp.net/attachments/689595933595402373/1044767617577144391/projeto2_1-diagrama_de_estados_elevador.drawio.png?width=1440&height=600)
