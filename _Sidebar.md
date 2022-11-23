@@ -8,8 +8,7 @@
 * [Reportar incêndio](https://github.com/Batacoito/Trivago/wiki/Reportar-inc%C3%AAndio)
 * [Chamar ajuda](https://github.com/Batacoito/Trivago/wiki/Chamar-ajuda)
 * [Gerenciar Usuários](https://github.com/Batacoito/Trivago/wiki/Gerenciar-Usu%C3%A1rios)
-
-
+* [Chamar elevador](https://github.com/Batacoito/Trivago/wiki/Chamar-elevador)
 
 **Diagrama de Classes**
 * [Diagrama de Classes](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Classes)
