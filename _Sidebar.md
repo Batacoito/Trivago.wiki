@@ -2,7 +2,8 @@
 
 **Casos de Uso**
 * [Casos de Uso](https://github.com/Batacoito/Trivago/wiki/Casos-de-Uso)
-* [Descrição dos Casos de Uso](https://github.com/Batacoito/Trivago/wiki/Descri%C3%A7%C3%A3o-dos-Casos-de-Uso)
+
+**Especificação Casos de Uso**
 * [Reportar emergência](https://github.com/Batacoito/Trivago/wiki/caso-de-uso-reportar-emerg%C3%AAncia-painel)
 
 
