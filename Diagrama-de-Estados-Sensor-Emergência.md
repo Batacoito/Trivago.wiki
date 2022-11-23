@@ -1,1 +1,1 @@
-asd
+![](https://cdn.discordapp.com/attachments/689595933595402373/1044767486983295076/projeto2_1-diagrama_de_estados_sensor_emergencia.drawio.png)
