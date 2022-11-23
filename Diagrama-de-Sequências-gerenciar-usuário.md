@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/689595933595402373/1044767190294995004/projeto2_1-sequencia_gerenciar_usuario.drawio.png)
+![](https://media.discordapp.net/attachments/689595933595402373/1045107499390472262/image.png)
