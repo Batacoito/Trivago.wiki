@@ -12,7 +12,12 @@
 
 **Diagrama de Estados**
 * [Menu Diagrama de Estados](https://github.com/Batacoito/Trivago/wiki/Menu-Diagrama-de-Estados)
-* [Diagrama de Estados de Log](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-estados-logs)
+* [Diagrama de Estados Log](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-estados-logs)
+* [Diagrama de Estados Sensor Emergência]()
+* [Diagrama de Estados Reconhecimento Facial]()
+* [Diagrama de Estados Painel]()
+* [Diagrama de Estados Usuário]()
+* [Diagrama de Estados Elevador]()
 
 **Diagrama de Atividades**
 * [Diagrama de Atividades](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Atividades)
