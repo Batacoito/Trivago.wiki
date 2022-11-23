@@ -1,0 +1,1 @@
+![](https://cdn.discordapp.com/attachments/689595933595402373/1044767418867777546/projeto2_1-diagrama_de_estados_logs.drawio.png)
