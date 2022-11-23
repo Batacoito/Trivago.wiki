@@ -1,2 +1,8 @@
-![](https://cdn.discordapp.com/attachments/689595933595402373/1044767617577144391/projeto2_1-diagrama_de_estados_elevador.drawio.png)![](https://cdn.discordapp.com/attachments/689595933595402373/1044767588951019541/projeto2_1-diagrama_de_estados_usuario.drawio.png)![](https://cdn.discordapp.com/attachments/689595933595402373/1044767551181299742/projeto2_1-diagrama_de_estados_painel.drawio.png)![](https://cdn.discordapp.com/attachments/689595933595402373/1044767520244125747/projeto2_1-diagrama_de_estados_reconhecimento_facial.drawio.png)
-![](https://cdn.discordapp.com/attachments/689595933595402373/1044767486983295076/projeto2_1-diagrama_de_estados_sensor_emergencia.drawio.png)
+**Diagrama de Estados**
+* [Menu Diagrama de Estados](https://github.com/Batacoito/Trivago/wiki/Menu-Diagrama-de-Estados)
+* [Diagrama de Estados Log](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-estados-logs)
+* [Diagrama de Estados Sensor Emergência](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Estados-Sensor-Emerg%C3%AAncia)
+* [Diagrama de Estados Reconhecimento Facial](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Estados-Reconhecimento-Facial)
+* [Diagrama de Estados Painel](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Estados-Painel)
+* [Diagrama de Estados Usuário](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Estados-Usu%C3%A1rio)
+* [Diagrama de Estados Elevador](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Estados-Elevador)
