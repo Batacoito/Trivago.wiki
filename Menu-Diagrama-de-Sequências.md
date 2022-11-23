@@ -1,1 +1,6 @@
-aaaa
+* [Menu Diagrama de Sequências](https://github.com/Batacoito/Trivago/wiki/Menu-Diagrama-de-Sequ%C3%AAncias)
+* [Diagrama de Sequências gerenciar usuário]()
+* [Diagrama de Sequências avisar emergência]()
+* [Diagrama de Sequências avisar incêndio]()
+* [Diagrama de Sequências chamar ajuda]()
+* [Diagrama de Sequências chamar elevador]()
