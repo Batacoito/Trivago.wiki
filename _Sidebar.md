@@ -6,6 +6,8 @@
 **Especificação Casos de Uso**
 * [Reportar emergência](https://github.com/Batacoito/Trivago/wiki/caso-de-uso-reportar-emerg%C3%AAncia-painel)
 * [Reportar incêndio](https://github.com/Batacoito/Trivago/wiki/Reportar-inc%C3%AAndio)
+* [Chamar ajuda](https://github.com/Batacoito/Trivago/wiki/Chamar-ajuda)
+
 
 
 **Diagrama de Classes**
