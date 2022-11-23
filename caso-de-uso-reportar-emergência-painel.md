@@ -1,3 +1,3 @@
-| Usuário | Painel | Painel |
+| Usuário | Painel | Elevador|
 | --- | --- | --- |
-| 1. O cliente solicita um cadastro ao sistema | 2. O sistema solicita um preenchimento de formulário para o cadastro do cliente | 2. O sistema solicita um preenchimento de formulário para o cadastro do cliente |
+| 1. O Usuário chama a emergência | 2. O painel ativa o modo de emergência| 3. O elevador desce para o térreo |
