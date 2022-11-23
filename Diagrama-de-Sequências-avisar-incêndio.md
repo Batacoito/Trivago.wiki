@@ -1,1 +1,1 @@
-a
+![](https://media.discordapp.net/attachments/689595933595402373/1044767290752774215/projeto2_1-Sequencia_avisar_incendio.drawio.png)
