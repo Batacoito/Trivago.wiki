@@ -1,1 +1,1 @@
-a
+![](https://media.discordapp.net/attachments/689595933595402373/1044767551181299742/projeto2_1-diagrama_de_estados_painel.drawio.png?width=1440&height=482)
