@@ -32,6 +32,7 @@
 
 **Diagrama de Atividades**
 * [Diagrama de Atividades](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Atividades)
+* [Diagrama de Atividades alterar usuário](https://github.com/Batacoito/Trivago/wiki/diagrama-de-atividades-usuário-alterando-outro-usuário)
 
 **Diagrama de Componentes**
 * [Diagrama de Componentes](https://github.com/Batacoito/Trivago/wiki/Diagrama-de-Componentes)
