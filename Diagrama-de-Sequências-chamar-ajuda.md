@@ -1,1 +1,1 @@
-a
+![](https://cdn.discordapp.com/attachments/689595933595402373/1044767333983461556/projeto2_1-Sequencia_chamar_ajuda.drawio.png)
