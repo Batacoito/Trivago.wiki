@@ -1,1 +1,3 @@
-aaa
+![](https://cdn.discordapp.com/attachments/689595933595402373/1044767617577144391/projeto2_1-diagrama_de_estados_elevador.drawio.png)![](https://cdn.discordapp.com/attachments/689595933595402373/1044767588951019541/projeto2_1-diagrama_de_estados_usuario.drawio.png)![](https://cdn.discordapp.com/attachments/689595933595402373/1044767551181299742/projeto2_1-diagrama_de_estados_painel.drawio.png)![](https://cdn.discordapp.com/attachments/689595933595402373/1044767520244125747/projeto2_1-diagrama_de_estados_reconhecimento_facial.drawio.png)
+![](https://cdn.discordapp.com/attachments/689595933595402373/1044767486983295076/projeto2_1-diagrama_de_estados_sensor_emergencia.drawio.png)
+![](https://media.discordapp.net/attachments/689595933595402373/1044767418867777546/projeto2_1-diagrama_de_estados_logs.drawio.png)
