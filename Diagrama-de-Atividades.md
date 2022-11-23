@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/689595933595402373/1044766646079848458/projeto2-diagrama_de_atividades_usuario.drawio.png)
+![](https://media.discordapp.net/attachments/689595933595402373/1045120351937515600/projeto2_1-diagrama_de_atividades.drawio.png?width=824&height=358.png)
